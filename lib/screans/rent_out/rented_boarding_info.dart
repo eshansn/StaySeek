@@ -1,0 +1,1 @@
+//this includes the rented bording room information 
