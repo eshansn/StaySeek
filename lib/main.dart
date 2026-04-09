@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'features/landing/landing_screen.dart';
+import 'package:stayseek/screans/common/landing_screen.dart';
 
 void main() {
   runApp(const MyApp());
@@ -29,7 +29,7 @@ class MyApp extends StatelessWidget {
           ),
         ),
       ),
-      home: const LandingScreen(),
+      home: LandingScreen(),
     );
   }
 }

@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:stayseek/widgets/index.dart';
+import 'find_signup_screen.dart';
 
 class FindLoginScreen extends StatefulWidget {
   const FindLoginScreen({super.key});
@@ -40,13 +41,13 @@ class _FindLoginScreenState extends State<FindLoginScreen> {
                       'Sign In',
                       style: TextStyle(
                         fontFamily: 'Montserrat',
-                        fontSize: 34,
+                        fontSize: 38,
                         fontWeight: FontWeight.bold,
                         color: Colors.white,
                       ),
                     ),
                   ),
-                  const SizedBox(height: 30),
+                  const SizedBox(height: 12),
                   GlassContainer(
                     child: Column(
                       children: [
@@ -54,7 +55,7 @@ class _FindLoginScreenState extends State<FindLoginScreen> {
                           hintText: "Please enter your Phone or Email",
                           keyboardType: TextInputType.emailAddress,
                         ),
-                        const SizedBox(height: 16),
+                        const SizedBox(height: 8),
                         CustomTextField(
                           hintText: "Please enter your Password",
                           isPassword: true,
@@ -72,7 +73,7 @@ class _FindLoginScreenState extends State<FindLoginScreen> {
                             ),
                           ),
                         ),
-                        const SizedBox(height: 16),
+
                         SizedBox(
                           width: double.infinity,
                           child: AnimatedGradientButton(
@@ -82,7 +83,7 @@ class _FindLoginScreenState extends State<FindLoginScreen> {
                             },
                           ),
                         ),
-                        const SizedBox(height: 12),
+                        const SizedBox(height: 8),
                         Row(
                           mainAxisAlignment: MainAxisAlignment.center,
                           children: [
@@ -94,7 +95,15 @@ class _FindLoginScreenState extends State<FindLoginScreen> {
                               ),
                             ),
                             GestureDetector(
-                              onTap: () {},
+                              onTap: () {
+                                Navigator.push(
+                                  context,
+                                  MaterialPageRoute(
+                                    builder: (context) =>
+                                        const FindSignupScreen(),
+                                  ),
+                                );
+                              },
                               child: const Text(
                                 "Sign Up",
                                 style: TextStyle(
@@ -106,7 +115,7 @@ class _FindLoginScreenState extends State<FindLoginScreen> {
                             ),
                           ],
                         ),
-                        const SizedBox(height: 16),
+                        const SizedBox(height: 12),
                         SocialLoginButtons(
                           onGooglePressed: () {
                             // TODO: Implement Google login

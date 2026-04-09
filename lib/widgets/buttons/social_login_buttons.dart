@@ -12,18 +12,19 @@ class SocialLoginButtons extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Column(
+    
+    return Row(
+      mainAxisAlignment: MainAxisAlignment.center,
       children: [
         const Text(
           "Or, Login with",
           style: TextStyle(color: Color(0xFFB3E5FC), fontSize: 12),
         ),
-        const SizedBox(height: 12),
-        Row(
-          mainAxisAlignment: MainAxisAlignment.center,
-          children: [
-            // Google Button
-            GestureDetector(
+        SizedBox(
+          width: 10,
+        ),
+        // Google Button
+        GestureDetector(
               onTap: onGooglePressed,
               child: Container(
                 padding: const EdgeInsets.all(12),
@@ -33,21 +34,21 @@ class SocialLoginButtons extends StatelessWidget {
                 ),
                 child: const Icon(Icons.g_mobiledata, color: Colors.white),
               ),
-            ),
-            const SizedBox(width: 24),
-            // Facebook Button
-            GestureDetector(
+        ),
+        SizedBox(
+          width: 10,
+        ),
+        // Facebook Button
+        GestureDetector(
               onTap: onFacebookPressed,
               child: Container(
                 padding: const EdgeInsets.all(12),
                 decoration: BoxDecoration(
-                  color: Colors.white.withValues(alpha: 0.2),
-                  shape: BoxShape.circle,
-                ),
-                child: const Icon(Icons.facebook, color: Colors.white),
-              ),
+                color: Colors.white.withValues(alpha: 0.2),
+                shape: BoxShape.circle,
             ),
-          ],
+            child: const Icon(Icons.facebook, color: Colors.white),
+          ),
         ),
       ],
     );
